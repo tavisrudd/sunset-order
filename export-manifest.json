@@ -1,5 +1,5 @@
 {
-  "content_sha256": "06fa854d18e1a5bfe415bb6e9850e31d74482c4ab0cfdcd44004ada2c2d2a0f2",
+  "content_sha256": "342a916523fd54618a2b94b18bde415dac13293beaf4f2a089fbea0db0a2c40f",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -45,17 +45,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "06ffbbe79b1f0f2dfcd7e5727cc59a7ab66e10f1b936b9a2a60f815787162692",
+      "sha256": "61d1ba6aa5e86fe6fb7fed0df7f84933d0d49590b181b3c509568814fe80d199",
       "source_blob": null
     },
     {
-      "bytes": 4095,
+      "bytes": 4391,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "3ba40152d0911d7ceace1bd7f5ffd9b6b6b7a1c0a5d58786310a4b7d034e0c89",
-      "source_blob": "6c50d938a3bbf006d22d7fdec218504500c425de"
+      "sha256": "b54b20688e06828ac0df883d53871c21b195e5d781f50e9930ef0e8b84588794",
+      "source_blob": "c026fe6edf81ea6421542623132e20f59dda7af7"
     },
     {
       "bytes": 567,
@@ -175,22 +175,22 @@
       "source_blob": "5fc6432ffb3bb348439a591affa24182d2f9c143"
     },
     {
-      "bytes": 609672,
+      "bytes": 609907,
       "mode": "100644",
       "path": "visual_proof/sunset-guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "f526c9efc1d002f84d8b746fac7d5608e94d8d55e0eae2018819075bff1868e7",
-      "source_blob": "78f9cb94a3a517e3000f58003a004647b0f49d0b"
+      "sha256": "64c7a41b07691b3a69e6ac8927d86183446151f8152525cad2431aadb07b9c67",
+      "source_blob": "c6c2a6e2a1bd4ab5b0dd55ee5f6c1a4bae7b155f"
     },
     {
-      "bytes": 24462,
+      "bytes": 24562,
       "mode": "100644",
       "path": "visual_proof/sunset-guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "5411d93d78e0e44009f438a39e9028014e27edc708f2759de75f04d2abe5e698",
-      "source_blob": "9b328b6b4f6a359d3961da456849d427a1aadd95"
+      "sha256": "070b6dae1c5cbd1144ac22a3ecb900571cdf5c00c6e780a30012fd64d219e5ff",
+      "source_blob": "037cfdd7f0c253b97837cdd0a76a704a964dd67d"
     }
   ],
   "github": "tavisrudd/sunset-order",
