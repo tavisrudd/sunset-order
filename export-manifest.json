@@ -1,0 +1,203 @@
+{
+  "content_sha256": "06fa854d18e1a5bfe415bb6e9850e31d74482c4ab0cfdcd44004ada2c2d2a0f2",
+  "excluded_path_count": 0,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": "a04710aadf4849bef58f3e9144de94bbde3dfefe"
+    },
+    {
+      "bytes": 1151,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "045513f3651157c08b89329f28139c90d02e150c7cdbc486cebd353296303bf6",
+      "source_blob": "913f0fca1f463be46bc2cfc92ac985389e9bab5e"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 250,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4096136bfd9013341882b24bb1e0a6eab3d93c648d633eb0ccce0a61129dbd3d",
+      "source_blob": "28f55e25f34438ee685a9406b4ce0ecf3a6fcf77"
+    },
+    {
+      "bytes": 498,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "06ffbbe79b1f0f2dfcd7e5727cc59a7ab66e10f1b936b9a2a60f815787162692",
+      "source_blob": null
+    },
+    {
+      "bytes": 4095,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "3ba40152d0911d7ceace1bd7f5ffd9b6b6b7a1c0a5d58786310a4b7d034e0c89",
+      "source_blob": "6c50d938a3bbf006d22d7fdec218504500c425de"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 2629,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8c6e68012ee70585c3df5d4fdf7bd4dd3565c89ff019158545026ff230cd6cff",
+      "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
+    },
+    {
+      "bytes": 360486,
+      "mode": "100644",
+      "path": "sunset-order.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "2533fff692cf4681a027f247090a8e7908f9e87447c1738707ee40d63256f1c4",
+      "source_blob": "571f4f2e75d03bf0315f00a6b4303b3cefd37a09"
+    },
+    {
+      "bytes": 37701,
+      "mode": "100644",
+      "path": "sunset-order.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "2883fc7a7b9656eb8b7615b457d69ed3d4eb4255f4f2251de2a829dcddf8ebbe",
+      "source_blob": "34959ed5f47cebf3aac58e38ce0e8b47732d3cfc"
+    },
+    {
+      "bytes": 3097,
+      "mode": "100644",
+      "path": "verification/build.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "19f993e8384cb088931528bfd472fa91895e1798a27d508b37398a79601ec628",
+      "source_blob": "a3751bc43b5781dc20f840bfd15f8afa5e54ed80"
+    },
+    {
+      "bytes": 144287,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-1.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "3ef67c0ece47180ce6d46bd24254349d81c94b4c06b26a2f3014a77f4d7eac8e",
+      "source_blob": "4b5f78704678c59f724f4f4f55d94482d44a41af"
+    },
+    {
+      "bytes": 286795,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-2.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "021519ec76650a15d52531e099e92c1d47f76933cc4cc0a854045c4f3489687c",
+      "source_blob": "f03e5de52d722769a237228cd928c46f408528be"
+    },
+    {
+      "bytes": 253780,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-3.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "8f8d4eda0de6434b30a54cd6ebb313743fdcd59015d2a046dcebc7a74e2aa218",
+      "source_blob": "5ac1b28b6fcd1062f7d0bbaf2f565f9cfa10e9d1"
+    },
+    {
+      "bytes": 413012,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-4.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "82ca6e6bfb257e722b8133145dafef7afaa892f7aac7614a5d14abcf6b55cd1d",
+      "source_blob": "7c3893656d1db05fd9d0442b92e79b81e4c1fb62"
+    },
+    {
+      "bytes": 343300,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-5.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "37ad6e119b496155f17aa5fd9464eea69d89e2c9219ded4c9d3054fee73f1e73",
+      "source_blob": "f719a752c03babfcf0ca90e2f9bbb68fbc0aca4a"
+    },
+    {
+      "bytes": 300664,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-6.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "2312bb25aea719465c7057177108b267ac8cd4599bbe69606c6fdb59ba721445",
+      "source_blob": "3c046951c4afc71bbeb8404cda036c4b9e41f407"
+    },
+    {
+      "bytes": 337690,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-7.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "664942d18786340d9f2d2f5f4f6385bdfb1562109236d5b8a0c04840f94ff8d7",
+      "source_blob": "9ba36346ec660bf85071b770d45dda4401d5e029"
+    },
+    {
+      "bytes": 368670,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-8.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "1f4c4c7b214be49e0d342041fce6f36bfcef315fe27d3e2b5e21b53fd83fd7e1",
+      "source_blob": "5fc6432ffb3bb348439a591affa24182d2f9c143"
+    },
+    {
+      "bytes": 609672,
+      "mode": "100644",
+      "path": "visual_proof/sunset-guide.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "f526c9efc1d002f84d8b746fac7d5608e94d8d55e0eae2018819075bff1868e7",
+      "source_blob": "78f9cb94a3a517e3000f58003a004647b0f49d0b"
+    },
+    {
+      "bytes": 24462,
+      "mode": "100644",
+      "path": "visual_proof/sunset-guide.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "5411d93d78e0e44009f438a39e9028014e27edc708f2759de75f04d2abe5e698",
+      "source_blob": "9b328b6b4f6a359d3961da456849d427a1aadd95"
+    }
+  ],
+  "github": "tavisrudd/sunset-order",
+  "main_sources": [
+    "sunset-order.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "sunset-order",
+  "schema_version": 1
+}
