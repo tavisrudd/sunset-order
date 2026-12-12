@@ -1,5 +1,5 @@
 {
-  "content_sha256": "342a916523fd54618a2b94b18bde415dac13293beaf4f2a089fbea0db0a2c40f",
+  "content_sha256": "7e92f0c15978db14d43c5b8668142eafaad5b8f9797f9cf7975f1a840d94d9b7",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -14,13 +14,13 @@
       "source_blob": "a04710aadf4849bef58f3e9144de94bbde3dfefe"
     },
     {
-      "bytes": 1151,
+      "bytes": 1262,
       "mode": "100644",
       "path": ".zenodo.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "045513f3651157c08b89329f28139c90d02e150c7cdbc486cebd353296303bf6",
-      "source_blob": "913f0fca1f463be46bc2cfc92ac985389e9bab5e"
+      "sha256": "b712150130bf7c2a8812b58ab1a10dac74c856d0415064372e383fb2568b456a",
+      "source_blob": "0d536b7554c3c4232a43011d0d472f808d2aff3b"
     },
     {
       "bytes": 470,
@@ -45,17 +45,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "61d1ba6aa5e86fe6fb7fed0df7f84933d0d49590b181b3c509568814fe80d199",
+      "sha256": "307f64f4ad08746685a56ef09ff8764a46986c462d3ab4b19923e5e7cbf00939",
       "source_blob": null
     },
     {
-      "bytes": 4391,
+      "bytes": 5188,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "b54b20688e06828ac0df883d53871c21b195e5d781f50e9930ef0e8b84588794",
-      "source_blob": "c026fe6edf81ea6421542623132e20f59dda7af7"
+      "sha256": "3cd2ce313636f3ed3b8623f41eec5d879d615f0a76837c9d0a5c6fed583dfc3d",
+      "source_blob": "903778ef9f8f3f3aa2f5829d6452708d1b81c13e"
     },
     {
       "bytes": 567,
@@ -76,22 +76,22 @@
       "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
     },
     {
-      "bytes": 360486,
+      "bytes": 400905,
       "mode": "100644",
       "path": "sunset-order.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "2533fff692cf4681a027f247090a8e7908f9e87447c1738707ee40d63256f1c4",
-      "source_blob": "571f4f2e75d03bf0315f00a6b4303b3cefd37a09"
+      "sha256": "e37f0abf1449ae48187ce663ed579efb913c1459de0aa4d7337707a5539fd815",
+      "source_blob": "4e2bdc8f177e8c231166c69f61d319850c1c64d4"
     },
     {
-      "bytes": 37701,
+      "bytes": 58797,
       "mode": "100644",
       "path": "sunset-order.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "2883fc7a7b9656eb8b7615b457d69ed3d4eb4255f4f2251de2a829dcddf8ebbe",
-      "source_blob": "34959ed5f47cebf3aac58e38ce0e8b47732d3cfc"
+      "sha256": "b6071d9f5fdf4bc16e89368bc07da0a1f53613bc762f96f5547b4957e30f6c90",
+      "source_blob": "6d0ccaf6056ef77a3cb06890a5900252b6a30420"
     },
     {
       "bytes": 3097,
