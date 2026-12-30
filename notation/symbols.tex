@@ -1,0 +1,1848 @@
+% Scoped symbol definitions for "The Picard-Fuchs Order of the Two-Dimensional Sunset Pencil".
+
+% --- Opening ---
+
+\ReaderSymbol{paper-start}{n}
+  {Number of edges}{Integer at least 2}
+  {The number of propagators of the sunset graph, all with positive mass.}
+  {}
+  {sec:question}
+\ReaderSymbol{paper-start}{d}
+  {Closed order}{Positive integer}
+  {The least order for the closed periods. It depends only on the multiplicities of the masses.}
+  {}
+  {th:main}
+\ReaderSymbol{paper-start}{s}
+  {Squared momentum}{Complex variable}
+  {The square of the external momentum. All equations are differential equations in this variable.}
+  {}
+  {sec:question}
+\ReaderSymbol{paper-start}{\C}
+  {Complex numbers}{Field}
+  {The coefficients. $\C(s)$ is the field of rational functions of $s$.}
+  {}
+  {sec:question}
+
+% --- One period and a projective question ---
+
+\ReaderUse{sec:question}{paper-start}{n}
+\ReaderUse{sec:question}{paper-start}{d}
+\ReaderUse{sec:question}{paper-start}{s}
+\ReaderUse{sec:question}{paper-start}{\C}
+\ReaderSymbol{sec:question}{p}
+  {Number of loops}{Integer $n-1$}
+  {The number of loops, which is also the dimension of the projective space that holds the integration variables.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{m_i}
+  {Mass}{Positive real number}
+  {The mass of the edge with number $i$. In the random walk it is the length of a step.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{i}
+  {Edge index}{Integer from 1 to $n$}
+  {Numbers the edges, their masses, angles and coordinates.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{x_i}
+  {Projective coordinate}{Homogeneous coordinate on $\PP^p$}
+  {One of $n$ homogeneous coordinates, one for each edge.}
+  {}
+  {sec:question}
+\ReaderAlias{sec:question}{x_i}{x_1}
+\ReaderAlias{sec:question}{x_i}{x_n}
+\ReaderSymbol{sec:question}{F_s}
+  {Equation of the pencil}{Homogeneous polynomial of degree $n$}
+  {The displayed product. Its zero set is the hypersurface where the integrand has its pole.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{\PP}
+  {Projective space}{Variety over $\C$}
+  {The space $\PP^p$ with the homogeneous coordinates $x_1,\ldots,x_n$.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{U_s}
+  {Complement of the hypersurface}{Open subset of $\PP^p$}
+  {The part of projective space where $F_s$ is not zero.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{\omega_s}
+  {Integrand}{Differential form of degree $p$ on $U_s$}
+  {The form $\Omega_0/F_s$. Its integrals over closed cycles in $U_s$ are the closed periods.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{\Omega_0}
+  {Projective volume form}{Differential form of degree $p$}
+  {The contraction of $\dd x_1\wedge\cdots\wedge\dd x_n$ by the Euler field.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{L}
+  {Differential operator in s}{Element of $\C(s)[\partial_s]$}
+  {A nonzero operator of least order that makes $\omega_s$ exact on the generic fibre. After the first theorem it denotes the monic one.}
+  {}
+  {eq:cert}
+\ReaderSymbol{sec:question}{\partial_s}
+  {Derivative in s}{Derivation}
+  {Differentiation in the squared momentum.}
+  {}
+  {eq:cert}
+\ReaderSymbol{sec:question}{\beta_s}
+  {Primitive}{Differential form of degree $p-1$ on $U_s$}
+  {A form with coefficients rational in $s$ whose exterior derivative is $L\omega_s$. It is regular on $U_s$.}
+  {}
+  {eq:cert}
+\ReaderSymbol{sec:question}{\dd_x}
+  {Relative derivative}{Exterior derivative}
+  {The exterior derivative in the projective coordinates, with $s$ held fixed.}
+  {}
+  {eq:cert}
+\ReaderSymbol{sec:question}{\Gamma}
+  {Global sections}{Space of forms}
+  {The forms that are regular on all of the space named first in the bracket.}
+  {}
+  {eq:cert}
+\ReaderSymbol{sec:question}{\Omega}
+  {Relative differential forms}{Sheaf}
+  {The sheaf of relative differential forms on $U_s$ over the field $\C(s)$, where the superscript gives the degree of the forms.}
+  {}
+  {eq:cert}
+\ReaderSymbol{sec:question}{a_1}
+  {Distinct masses}{Positive real numbers}
+  {The different values among the masses, each listed once.}
+  {}
+  {sec:question}
+\ReaderAlias{sec:question}{a_1}{a_l}
+\ReaderSymbol{sec:question}{n_j}
+  {Multiplicity}{Positive integer}
+  {The number of edges whose mass is the distinct mass with number $j$.}
+  {}
+  {sec:question}
+\ReaderAlias{sec:question}{n_j}{n_1}
+\ReaderAlias{sec:question}{n_j}{n_l}
+\ReaderSymbol{sec:question}{l}
+  {Number of distinct masses}{Positive integer}
+  {The number of different values among the $n$ masses.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{j}
+  {Index of a distinct mass}{Integer from 1 to $l$}
+  {Numbers the distinct masses and their multiplicities.}
+  {}
+  {eq:counts}
+\ReaderSymbol{sec:question}{B}
+  {Level polynomial}{Polynomial in $z$}
+  {The product with one factor for each distinct mass. Its coefficients are the level sizes.}
+  {}
+  {eq:counts}
+\ReaderSymbol{sec:question}{z}
+  {Counting variable}{Formal variable}
+  {The variable of the polynomial $B$. The bracket $[z^k]$ takes a coefficient.}
+  {}
+  {eq:counts}
+\ReaderSymbol{sec:question}{D}
+  {Total count}{Integer $B(1)$}
+  {The sum of all coefficients of $B$. It is the first of the three ranks in the diagram.}
+  {}
+  {eq:counts}
+\ReaderSymbol{sec:question}{b}
+  {First loss}{Coefficient of $B$}
+  {The coefficient at $\lfloor n/2\rfloor$. The first Laplace transform lowers the rank by this number.}
+  {}
+  {eq:counts}
+\ReaderSymbol{sec:question}{c}
+  {Second loss}{Coefficient of $B$}
+  {The coefficient at $\lfloor(n-1)/2\rfloor$. The second Laplace transform lowers the rank by this number. For odd $n$ it equals $b$.}
+  {}
+  {eq:counts}
+\ReaderSymbol{sec:question}{\theta_i}
+  {Angle}{Independent uniform random angle}
+  {The direction of the step with length $m_i$.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{e}
+  {Base of exponentials}{Real number}
+  {The base of the natural exponential function.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{H}
+  {Squared distance}{Random variable}
+  {The square of the distance from the start after $n$ steps of lengths $m_i$ in independent uniform directions.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{M_k}
+  {Even moment}{Positive real number}
+  {The expectation of $H^k$.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{\E}
+  {Expectation}{Average over the angles}
+  {The mean value over the independent uniform angles.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{k}
+  {Moment index}{Nonnegative integer}
+  {The power of $H$ whose mean value is taken, and the index of the power series built from these moments.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{G}
+  {Resolvent}{Function of $s$}
+  {The mean value of $1/(s-H)$. Up to a fixed nonzero factor it is the period of $\omega_s$ over the torus.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{u}
+  {First series variable}{Formal variable}
+  {The variable of the moment series divided by $(k!)^2$.}
+  {}
+  {th:main}
+\ReaderSymbol{sec:question}{t}
+  {Second series variable}{Formal variable}
+  {The variable of the moment series divided by $k!$.}
+  {}
+  {th:main}
+\ReaderSymbol{sec:question}{y_i}
+  {Logarithmic coordinate}{Real number}
+  {Defined by $x_i=e^{y_i}/m_i$, with $y_n=0$.}
+  {}
+  {eq:positive}
+\ReaderAlias{sec:question}{y_i}{y_1}
+\ReaderAlias{sec:question}{y_i}{y_n}
+\ReaderAlias{sec:question}{y_i}{y_p}
+\ReaderSymbol{sec:question}{y}
+  {Point of integration}{Vector in $\R^p$}
+  {The vector of the coordinates $y_1,\ldots,y_p$.}
+  {}
+  {eq:positive}
+\ReaderSymbol{sec:question}{\R}
+  {Real numbers}{Field}
+  {The domain of the positive integral is $\R^p$.}
+  {}
+  {eq:positive}
+\ReaderSymbol{sec:question}{a}
+  {Threshold}{Positive real number $(\sum_i m_i)^2$}
+  {The square of the sum of all masses. The integral $I$ is defined off the ray from this point to infinity.}
+  {}
+  {eq:positive}
+\ReaderSymbol{sec:question}{I}
+  {Uncut integral}{Function of $s$}
+  {The integral over the positive simplex in the normalization shown, defined for $s\notin[a,\infty)$.}
+  {}
+  {eq:positive}
+\ReaderSymbol{sec:question}{S}
+  {Positive form of the denominator}{Function on $\R^p$}
+  {The product of the two sums in the display, for $y_n=0$.}
+  {}
+  {eq:positive}
+\ReaderSymbol{sec:question}{K_L}
+  {Closed period field}{Differential field over $\C(s)$}
+  {Generated by a basis of solutions of $Lf=0$ and their derivatives, as germs at an ordinary point.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{Lf=0}
+  {Closed equation}{Homogeneous linear differential equation}
+  {The equation of the closed periods for an unknown function $f$ of $s$.}
+  {}
+  {sec:question}
+\ReaderSymbol{sec:question}{P}
+  {Operator without denominators}{Operator with coefficients in $\C[s]$}
+  {The product $q(s)L$, whose coefficients are polynomials.}
+  {}
+  {th:uncut}
+\ReaderSymbol{sec:question}{q}
+  {Common denominator}{Nonzero polynomial in $s$}
+  {A polynomial that clears the denominators of the coefficients of $L$.}
+  {}
+  {th:uncut}
+\ReaderSymbol{sec:question}{r_1}
+  {Exponents}{Nonnegative integers}
+  {The exponents of a term in the expansion of the power $k$, with sum $k$.}
+  {}
+  {eq:series}
+\ReaderAlias{sec:question}{r_1}{r_n}
+
+% --- How to separate coincident frequencies ---
+
+\ReaderUse{sec:bessel}{sec:question}{M_k}
+\ReaderUse{sec:bessel}{sec:question}{\C}
+\ReaderUse{sec:bessel}{sec:question}{n_j}
+\ReaderUse{sec:bessel}{sec:question}{l}
+\ReaderSymbol{sec:bessel}{k}
+  {Summation index}{Nonnegative integer}
+  {The power of $u$ in the series of $f_a$ and of $F$.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{u}
+  {Variable of the divided series}{Complex variable}
+  {The variable of $F$, whose coefficients are the moments divided by $(k!)^2$.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{\vartheta}
+  {Euler derivation}{Operator $u\partial_u$}
+  {Multiplies $u^k$ by $k$.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{\partial_u}
+  {Derivative in u}{Derivation}
+  {Differentiation in the variable $u$.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{f_a}
+  {Bessel factor}{Entire function of $u$}
+  {The series with coefficients $a^{2k}/(k!)^2$, equal to $I_0(2a\sqrt u)$.}
+  {}
+  {sec:bessel}
+\ReaderAlias{sec:bessel}{f_a}{f_{a_j}}
+\ReaderSymbol{sec:bessel}{a}
+  {One mass}{Positive real number}
+  {The mass that belongs to one Bessel factor.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{I_0}
+  {Modified Bessel function}{Entire function}
+  {The modified Bessel function of the first kind of order zero.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{F}
+  {Divided moment series}{Entire function of $u$}
+  {The moment series with coefficients divided by $(k!)^2$. It is a product of Bessel factors.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{a_j}
+  {Distinct mass}{Positive real number}
+  {The distinct mass with number $j$, of multiplicity $n_j$.}
+  {}
+  {eq:counts}
+\ReaderSymbol{sec:bessel}{j}
+  {Index of a distinct mass}{Integer from 1 to $l$}
+  {Numbers the distinct masses.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{r}
+  {Row}{Vector of rational functions}
+  {A row that acts on the solutions of a linear system.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{A}
+  {Matrix of a linear system}{Square matrix of rational functions}
+  {The matrix in a system $Y'=AY$.}
+  {}
+  {sec:bessel}
+\ReaderSymbol{sec:bessel}{Y'=A Y}
+  {General linear system}{System of differential equations}
+  {A first-order system for a column $Y$ of functions with a square matrix $A$. The definition of a cyclic row uses it.}
+  {}
+  {sec:bessel}
+
+\ReaderSymbol{passage:coordinates}{j}
+  {Index of a distinct mass}{Integer from 1 to $l$}
+  {Numbers the distinct masses and the symmetric powers in the tensor product.}
+  {}
+  {passage:coordinates}
+\ReaderAlias{passage:coordinates}{j}{\bigotimes_j}
+\ReaderSymbol{passage:coordinates}{y}
+  {Solution of one factor}{Function of $u$}
+  {A solution of the equation of one Bessel factor. With its derivative $\vartheta y$ it gives two coordinates.}
+  {}
+  {passage:coordinates}
+\ReaderSymbol{passage:coordinates}{k}
+  {Tuple of counts}{Tuple $(k_1,\ldots,k_l)$}
+  {The index of a coordinate of the product system, with $0\le k_j\le n_j$.}
+  {}
+  {passage:coordinates}
+\ReaderAlias{passage:coordinates}{k}{k_1}
+\ReaderAlias{passage:coordinates}{k}{k_l}
+\ReaderSymbol{passage:coordinates}{k_j}
+  {Number of differentiated copies}{Integer from 0 to $n_j$}
+  {How many of the $n_j$ copies at mass $a_j$ are differentiated.}
+  {}
+  {passage:coordinates}
+\ReaderSymbol{passage:coordinates}{Y}
+  {Regular product vector}{Column of $D$ functions of $u$}
+  {The coordinates are the products of the entries that the index prescribes.}
+  {}
+  {passage:coordinates}
+\ReaderSymbol{passage:coordinates}{e_j}
+  {Unit tuple}{Tuple of integers}
+  {Has the entry 1 at position $j$ and zeros elsewhere.}
+  {}
+  {passage:coordinates}
+\ReaderSymbol{passage:coordinates}{N}
+  {Raising matrix}{Constant nilpotent matrix}
+  {Its nonzero entries are $n_j-k_j$ in row $k$ and column $k+e_j$.}
+  {}
+  {eq:tensor}
+\ReaderAlias{passage:coordinates}{N}{N_{k,k+e_j}}
+\ReaderSymbol{passage:coordinates}{L_0}
+  {Mass matrix}{Constant matrix}
+  {Its nonzero entries are $k_ja_j^2$ in row $k$ and column $k-e_j$.}
+  {}
+  {eq:tensor}
+\ReaderSymbol{passage:coordinates}{K}
+  {Level matrix}{Diagonal matrix}
+  {The entry at the index $k$ is the level $|k|=\sum_jk_j$.}
+  {}
+  {passage:coordinates}
+\ReaderAlias{passage:coordinates}{K}{K_{kk}}
+\ReaderSymbol{passage:coordinates}{e}
+  {Row at level zero}{Constant row}
+  {Picks the coordinate at level zero, so that $F=eY$.}
+  {}
+  {passage:coordinates}
+\ReaderSymbol{passage:coordinates}{v_0}
+  {Column at level zero}{Constant column}
+  {The coordinate column at level zero, which is the value $Y(0)$.}
+  {}
+  {passage:coordinates}
+
+\ReaderUse{proof-lem:cyclic}{sec:bessel}{u}
+\ReaderUse{proof-lem:cyclic}{sec:bessel}{a}
+\ReaderSymbol{proof-lem:cyclic}{t}
+  {Pulled back variable}{Variable with $u=-t^2/4$}
+  {The new variable in which the Bessel solutions oscillate.}
+  {}
+  {proof-lem:cyclic}
+\ReaderSymbol{proof-lem:cyclic}{y}
+  {Solution of one factor}{Function of $t$}
+  {A solution of the Bessel equation of one mass $a$.}
+  {}
+  {proof-lem:cyclic}
+
+\ReaderUse{passage:oscillatory}{proof-lem:cyclic}{t}
+\ReaderUse{passage:oscillatory}{proof-lem:cyclic}{a}
+\ReaderUse{passage:oscillatory}{sec:bessel}{f_a}
+\ReaderUse{passage:oscillatory}{sec:bessel}{\C}
+\ReaderSymbol{passage:oscillatory}{h_\pm}
+  {Oscillatory solutions}{Conjugate functions on the positive ray}
+  {Two solutions for one mass $a$, with leading terms $t^{-1/2}e^{\pm\ii at}$.}
+  {}
+  {passage:oscillatory}
+\ReaderAlias{passage:oscillatory}{h_\pm}{h_+}
+\ReaderSymbol{passage:oscillatory}{e}
+  {Base of exponentials}{Real number}
+  {The base of the natural exponential function.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{\nu}
+  {Order in the expansion}{Positive integer}
+  {The power of $t^{-1}$ in the asymptotic expansion.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{c_\nu}
+  {Coefficient of the expansion}{Complex number}
+  {The coefficient of $t^{-\nu}$ in the expansion of $h_+$ or $h_-$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{v}
+  {Rescaled solution}{Function $\sqrt t\,h_+$}
+  {Satisfies the equation without a first derivative and the integral equation shown.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{s}
+  {Integration variable}{Real number at least $t$}
+  {The variable of the integral from $t$ to infinity. It is not the momentum here.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{\partial_t}
+  {Derivative in t}{Derivation}
+  {Differentiation in the variable $t$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{j}
+  {Degree of truncation}{Nonnegative integer}
+  {The expansion is cut off after the power $t^{-j}$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{O}
+  {Order of magnitude}{Bound}
+  {A term bounded by a constant times the expression in the bracket for large $t$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{E_j}
+  {Error of the truncation}{Function of $t$}
+  {The difference between the solution and its expansion cut off after degree $-j$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{B_j}
+  {Tail bound}{Function of $T$}
+  {The supremum of $|E_j(t)|$ over $t\ge T$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{T}
+  {Start of the tail}{Large positive number}
+  {The estimates hold for all $t\ge T$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{C_j}
+  {Constant of the estimate}{Positive number}
+  {A constant for the truncation after degree $-j$.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{y_0}
+  {Regular solution}{Function of $t$}
+  {The solution $f_a(-t^2/4)$, with value one at zero.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{\tau}
+  {Integration variable}{Positive number}
+  {The variable of the integral that gives the second solution.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{I}
+  {Identity matrix}{Matrix of size 2}
+  {The identity on the two solutions of one factor.}
+  {}
+  {passage:oscillatory}
+\ReaderSymbol{passage:oscillatory}{N_a}
+  {Logarithm of the loop for one mass}{Nilpotent matrix of size 2}
+  {A loop about zero acts on the two solutions by $I+N_a$. Its kernel and image are spanned by $y_0$.}
+  {}
+  {passage:oscillatory}
+
+\ReaderUse{passage:frequencies}{proof-lem:cyclic}{t}
+\ReaderUse{passage:frequencies}{passage:oscillatory}{e}
+\ReaderUse{passage:frequencies}{passage:oscillatory}{O}
+\ReaderUse{passage:frequencies}{sec:question}{n}
+\ReaderUse{passage:frequencies}{sec:question}{n_j}
+\ReaderSymbol{passage:frequencies}{\R}
+  {Real numbers}{Field}
+  {The shift $x$ takes all real values.}
+  {}
+  {passage:frequencies}
+\ReaderUse{passage:frequencies}{sec:bessel}{a_j}
+\ReaderUse{passage:frequencies}{sec:bessel}{j}
+\ReaderSymbol{passage:frequencies}{k_j}
+  {Number of minus choices}{Integer from 0 to $n_j$}
+  {How many of the $n_j$ factors of mass $a_j$ take the solution with the minus sign.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{\Phi}
+  {Fundamental matrix}{Matrix of functions of $t$}
+  {Its columns are a basis of solutions of the pulled back product system, built from the oscillatory bases.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{U}
+  {Leading matrix}{Constant invertible matrix}
+  {The leading coefficient of $\Phi$ after the oscillating factors are taken out.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{\lambda_k}
+  {Frequency of a column}{Real number}
+  {The signed sum $\sum_j(n_j-2k_j)a_j$. The index $k$ counts the minus choices at each distinct mass. Different columns may have the same frequency.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{(1,\pm\ii)^t}
+  {Coordinate pairs}{Transposed pairs}
+  {The leading coordinates of the two oscillatory solutions of one factor, written as columns.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{r}
+  {Row}{Nonzero row of rational functions of $t$}
+  {The row whose vanishing outputs are studied.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{V_r}
+  {Solutions that the row kills}{Subspace of constant columns}
+  {All $\xi$ for which $r(t)\Phi(t)\xi$ vanishes identically.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{\xi}
+  {Column of coefficients}{Constant column}
+  {Combines the columns of $\Phi$ to a solution.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{\xi_\lambda}
+  {Part of one frequency}{Constant column}
+  {The part of $\xi$ in the columns with frequency $\lambda$.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{\lambda}
+  {One frequency}{Real number}
+  {A value taken by some of the $\lambda_k$.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{T}
+  {Length of the averaging interval}{Positive number}
+  {The mean value is taken over $[T,2T]$, and then $T$ goes to infinity.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{C}
+  {Matrix of derivative rows}{Matrix of rational functions}
+  {Its rows are $r$ and its derivatives up to, but excluding, the first dependence.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{C^+}
+  {Right inverse}{Matrix of rational functions}
+  {A rational right inverse of the matrix $C$, built from a nonzero minor.}
+  {}
+  {passage:frequencies}
+\ReaderSymbol{passage:frequencies}{x}
+  {Shift}{Real number}
+  {The parameter of the diagonal matrices that leave $V_r$ invariant.}
+  {}
+  {passage:frequencies}
+
+\ReaderUse{passage:masses}{passage:frequencies}{V_r}
+\ReaderUse{passage:masses}{passage:frequencies}{\Phi}
+\ReaderUse{passage:masses}{passage:frequencies}{C}
+\ReaderUse{passage:masses}{passage:frequencies}{x}
+\ReaderUse{passage:masses}{passage:frequencies}{\lambda_k}
+\ReaderUse{passage:masses}{passage:frequencies}{r}
+\ReaderUse{passage:masses}{sec:question}{a_1}
+\ReaderUse{passage:masses}{sec:question}{D}
+\ReaderSymbol{passage:masses}{N_{a_j}}
+  {Logarithm of the loop for one mass}{Nilpotent matrix of size 2}
+  {The logarithm of the loop about zero on the solutions of one factor with mass $a_j$.}
+  {}
+  {passage:oscillatory}
+
+\ReaderUse{subsec:counts}{passage:coordinates}{N}
+\ReaderUse{subsec:counts}{passage:coordinates}{Y}
+\ReaderUse{subsec:counts}{passage:coordinates}{v_0}
+\ReaderUse{subsec:counts}{sec:bessel}{u}
+\ReaderUse{subsec:counts}{sec:question}{b}
+\ReaderUse{subsec:counts}{sec:question}{c}
+\ReaderSymbol{subsec:counts}{P}
+  {Holomorphic factor}{Matrix of functions of $u$}
+  {The regular factor of a fundamental matrix at zero, with $P(0)=I$.}
+  {}
+  {subsec:counts}
+\ReaderSymbol{subsec:counts}{I}
+  {Identity matrix}{Square matrix}
+  {The identity matrix.}
+  {}
+  {subsec:counts}
+\ReaderSymbol{subsec:counts}{h}
+  {Order of a coefficient}{Integer at least 1}
+  {The power of $u$ whose coefficient in $P$ is found.}
+  {}
+  {subsec:counts}
+\ReaderSymbol{subsec:counts}{O}
+  {Order of magnitude}{Bound}
+  {A quantity bounded by a constant times the expression in the bracket.}
+  {}
+  {subsec:counts}
+
+\ReaderUse{passage:chains}{passage:coordinates}{N}
+\ReaderUse{passage:chains}{passage:coordinates}{K}
+\ReaderUse{passage:chains}{sec:question}{n}
+\ReaderUse{passage:chains}{sec:question}{D}
+\ReaderUse{passage:chains}{sec:question}{b}
+\ReaderUse{passage:chains}{sec:question}{c}
+\ReaderUse{passage:chains}{subsec:counts}{I}
+\ReaderSymbol{passage:chains}{N^*}
+  {Adjoint}{Matrix}
+  {The adjoint of $N$ for the inner product induced from the two-dimensional factors.}
+  {}
+  {passage:chains}
+\ReaderSymbol{passage:chains}{v}
+  {Highest vector}{Column with $Nv=0$}
+  {The vector from which a chain is built with the powers of $N^*$.}
+  {}
+  {passage:chains}
+\ReaderSymbol{passage:chains}{h}
+  {Weight}{Nonnegative integer}
+  {The weight of the highest vector. The chain has length $h+1$.}
+  {}
+  {passage:chains}
+\ReaderSymbol{passage:chains}{j}
+  {Step in a chain}{Positive integer}
+  {The power of $N^*$ applied to the highest vector.}
+  {}
+  {passage:chains}
+\ReaderSymbol{passage:chains}{k}
+  {Lowest level of a chain}{Nonnegative integer}
+  {A chain runs from level $k$ to level $n-k$.}
+  {}
+  {passage:chains}
+
+% --- A Laplace transform with its endpoint ---
+
+\ReaderUse{sec:lap}{sec:question}{\C}
+\ReaderSymbol{sec:lap}{u}
+  {Variable before the transform}{Complex variable}
+  {The variable that the Laplace integral removes.}
+  {}
+  {sec:lap}
+\ReaderSymbol{sec:lap}{\partial_u}
+  {Derivative in u}{Derivation}
+  {Together with $u$ it generates the Weyl algebra.}
+  {}
+  {sec:lap}
+\ReaderSymbol{sec:lap}{Y}
+  {Solution}{Column of $r$ functions of $u$}
+  {A solution of the system $Y'=(A+R/u)Y$.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{A}
+  {Constant part of the system}{Constant matrix of size $r$}
+  {The coefficient matrix at infinity in $u$.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{R}
+  {Residue at zero}{Constant matrix of size $r$}
+  {The matrix at $1/u$. The matrix $hI+R$ is invertible for every negative integer $h$.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{r}
+  {Size of the system}{Positive integer}
+  {The number of coordinates before the transform.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{h}
+  {Integer exponent}{Integer}
+  {An integer added to a matrix as a multiple of the identity, or the power of $u$ that it belongs to.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{I}
+  {Identity matrix}{Matrix of size $r$}
+  {The identity matrix.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{P}
+  {Meromorphic factor}{Matrix of functions of $u$}
+  {The factor of the local fundamental matrix without logarithms. Both it and its inverse are meromorphic at zero.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{J}
+  {Nilpotent exponent}{Constant nilpotent matrix}
+  {Carries the logarithms of the local fundamental matrix. The rank falls by the dimension of its kernel.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{e}
+  {Output row}{Constant row}
+  {The row that turns a solution into the scalar output. The product $eP$ is holomorphic at zero.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{f}
+  {Output}{Nonzero function on the positive ray}
+  {Locally the function $ePv$. Its Laplace integral is the function whose order is found.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{v}
+  {Chosen constant vector}{Vector in $\ker J\cap\im J$}
+  {The solution with this constant column has no logarithm.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{e^{-su}}
+  {Laplace kernel}{Exponential function}
+  {The factor of the Laplace integral, with the natural exponential.}
+  {}
+  {lem:lap}
+\ReaderSymbol{sec:lap}{s}
+  {Variable after the transform}{Complex variable}
+  {The variable of the Laplace integral.}
+  {}
+  {lem:lap}
+
+\ReaderSymbol{proof-lem:lap}{\W}
+  {Module of Laurent rows}{Module over the Weyl algebra}
+  {The rows of length $r$ with entries in $\C[u,u^{-1}]$, with the action of the system.}
+  {}
+  {proof-lem:lap}
+\ReaderSymbol{proof-lem:lap}{\V}
+  {Module of the output row}{Submodule of $\W$}
+  {Generated by the row $e$ under multiplication by $u$ and differentiation.}
+  {}
+  {proof-lem:lap}
+
+\ReaderSymbol{passage:endpoint}{f_+}
+  {Extension by zero}{Distribution on the real line}
+  {Equal to $f$ on the positive ray and zero on the negative ray.}
+  {}
+  {passage:endpoint}
+\ReaderSymbol{passage:endpoint}{v_1}
+  {Preimage of the chosen vector}{Constant vector}
+  {Chosen with $Jv_1=v$.}
+  {}
+  {passage:endpoint}
+\ReaderSymbol{passage:endpoint}{\pi}
+  {Circle constant}{Real number}
+  {The ratio of the circumference of a circle to its diameter.}
+  {}
+  {passage:endpoint}
+\ReaderSymbol{passage:endpoint}{a}
+  {Constant row in the module}{Constant row in $\V$}
+  {A row for which $aP$ is holomorphic at zero.}
+  {}
+  {passage:endpoint}
+
+\ReaderSymbol{passage:principal-parts}{a}
+  {Row}{Element of $\W$}
+  {The row whose principal part on $\ker J$ is taken.}
+  {}
+  {passage:principal-parts}
+\ReaderSymbol{passage:principal-parts}{q}
+  {Local coordinates of a row}{Row of meromorphic functions}
+  {The row $aP$. Its derivative is $q'+qJ/u$.}
+  {}
+  {passage:principal-parts}
+\ReaderSymbol{passage:principal-parts}{\mathcal A}
+  {Arbitrary submodule}{Nonzero submodule of $\W$}
+  {Any nonzero submodule. The proof shows that it contains the kernel of the map to principal parts.}
+  {}
+  {passage:principal-parts}
+\ReaderSymbol{passage:principal-parts}{L}
+  {Vanishing order}{Nonnegative integer}
+  {The module $\mathcal A$ contains every polynomial row divisible by $u^L$. It is not the operator here.}
+  {}
+  {passage:principal-parts}
+
+\ReaderSymbol{passage:transformed-rank}{\partial_s}
+  {Derivative in s}{Derivation}
+  {After the substitution it acts as multiplication by $-u$.}
+  {}
+  {passage:transformed-rank}
+\ReaderSymbol{passage:transformed-rank}{[u^h]}
+  {Column of symbols}{Column of $r$ elements of the module}
+  {The coordinate rows, each multiplied by the shown power of $u$.}
+  {}
+  {passage:transformed-rank}
+\ReaderAlias{passage:transformed-rank}{[u^h]}{[u^{h-1}]}
+\ReaderAlias{passage:transformed-rank}{[u^h]}{[u^{-1}]}
+\ReaderSymbol{passage:transformed-rank}{\Z}
+  {Integers}{Ring}
+  {The relations are taken for every integer exponent.}
+  {}
+  {passage:transformed-rank}
+
+% --- Restoring the two factorials ---
+
+\ReaderUse{sec:twice}{sec:bessel}{u}
+\ReaderUse{sec:twice}{sec:bessel}{F}
+\ReaderUse{sec:twice}{passage:coordinates}{Y}
+\ReaderUse{sec:twice}{passage:coordinates}{L_0}
+\ReaderUse{sec:twice}{passage:coordinates}{N}
+\ReaderUse{sec:twice}{passage:coordinates}{K}
+\ReaderUse{sec:twice}{passage:coordinates}{v_0}
+\ReaderUse{sec:twice}{passage:coordinates}{e}
+\ReaderUse{sec:twice}{sec:question}{D}
+\ReaderUse{sec:twice}{sec:question}{b}
+\ReaderUse{sec:twice}{sec:question}{H}
+\ReaderUse{sec:twice}{sec:question}{\E}
+\ReaderSymbol{sec:twice}{s}
+  {Laplace variable}{Complex variable}
+  {The variable dual to $u$ in the first transform, later set to $1/t$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{\partial_s}
+  {Derivative in the Laplace variable}{Derivation}
+  {Differentiation in the Laplace variable $s$ of the first transform, which acts as multiplication by $-u$ before the transform.}
+  {}
+  {sec:twice}
+\ReaderUse{sec:twice}{subsec:counts}{P}
+\ReaderSymbol{sec:twice}{\V}
+  {Module of the output row}{Module over the Weyl algebra}
+  {The module from the proof of the Laplace lemma, for this system. It is generated by the row $e$.}
+  {}
+  {proof-lem:lap}
+\ReaderSymbol{sec:twice}{W}
+  {First transform}{Column of functions of $s$}
+  {The Laplace transform of $Y$, taken in each coordinate.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{Z}
+  {Column of simple poles}{Column in the localized module}
+  {The column of symbols $[u^{-1}]$. Only the combinations $NZ$ are used.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{[u^{-1}]}
+  {Column of symbols}{Column in the localized module}
+  {The coordinate rows, each multiplied by $u^{-1}$.}
+  {}
+  {passage:transformed-rank}
+\ReaderSymbol{sec:twice}{[1]}
+  {Column of constant symbols}{Column in the localized module}
+  {The coordinate rows themselves, that is with $u^0$.}
+  {}
+  {passage:transformed-rank}
+\ReaderSymbol{sec:twice}{I}
+  {Identity matrix}{Square matrix}
+  {The identity matrix.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{q}
+  {Row of coefficients}{Row over $\C(s)$}
+  {Combines the entries of $NZ$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{S}
+  {Image of the raising matrix}{Vector space of dimension $D-b$}
+  {The space $\im N$, on which the second system lives.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{t}
+  {Inverse variable}{Positive number}
+  {Defined by $s=1/t$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{U}
+  {Rescaled first transform}{Column of functions of $t$ with values in $\im N$}
+  {The column $(sI-L_0)W(s)$ at $s=1/t$. It realizes $NZ$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{\phi}
+  {Exponential moment function}{Function of $t$}
+  {The mean value of $e^{tH}$, with coefficients $M_k/k!$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{e^{tH}}
+  {Exponential of the squared distance}{Random variable}
+  {The natural exponential of $tH$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{e^{-u/t}}
+  {Laplace kernel}{Exponential function}
+  {The factor of the first Laplace integral at $s=1/t$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{V}
+  {Regraded column}{Column of functions of $t$}
+  {Defined by $U=t^KV$.}
+  {}
+  {eq:phi}
+\ReaderSymbol{sec:twice}{A_1}
+  {Constant part of the second system}{Constant matrix on $\im N$}
+  {The restriction of $N(I-L_0)^{-1}$ to $\im N$.}
+  {}
+  {eq:phi}
+\ReaderSymbol{sec:twice}{N'}
+  {Restricted raising matrix}{Nilpotent matrix on $\im N$}
+  {The restriction of $N$ to its own image.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{P_1}
+  {Holomorphic factor of the second system}{Matrix of functions of $t$}
+  {The regular factor in the local fundamental matrix, with $P_1(0)=I_S$.}
+  {}
+  {sec:twice}
+\ReaderSymbol{sec:twice}{I_S}
+  {Identity on the image}{Identity map}
+  {The identity of the space $\im N$.}
+  {}
+  {sec:twice}
+
+\ReaderUse{passage:first-transform}{sec:question}{n}
+\ReaderUse{passage:first-transform}{sec:question}{m_i}
+\ReaderUse{passage:first-transform}{sec:lap}{R}
+\ReaderSymbol{passage:first-transform}{A}
+  {Constant part of the system}{Constant matrix}
+  {In this use of the Laplace lemma it is $L_0$.}
+  {}
+  {passage:first-transform}
+\ReaderSymbol{passage:first-transform}{J}
+  {Nilpotent exponent}{Constant nilpotent matrix}
+  {In this use of the Laplace lemma it is $N$.}
+  {}
+  {passage:first-transform}
+\ReaderSymbol{passage:first-transform}{k}
+  {Power of u}{Nonnegative integer}
+  {The index of a coefficient in the power series of $Y$.}
+  {}
+  {passage:first-transform}
+
+\ReaderSymbol{passage:second-transform}{\Re}
+  {Real part}{Function of a complex number}
+  {The real part of the number after it.}
+  {}
+  {passage:second-transform}
+\ReaderUse{passage:second-transform}{sec:question}{m_i}
+\ReaderUse{passage:second-transform}{sec:question}{G}
+\ReaderSymbol{passage:second-transform}{s}
+  {Squared momentum}{Complex variable}
+  {The square of the external momentum, the variable of the closed period $G(s)$ and of its differential operator $L$.}
+  {}
+  {passage:second-transform}
+\ReaderUse{passage:second-transform}{sec:question}{c}
+\ReaderSymbol{passage:second-transform}{R}
+  {Residue of the second system}{Constant matrix on $\im N$}
+  {The restriction of $-K$ to $\im N$. It is the matrix at $1/t$ in the system for $V$.}
+  {}
+  {passage:second-transform}
+\ReaderSymbol{passage:second-transform}{J}
+  {Nilpotent exponent}{Nilpotent matrix on $\im N$}
+  {In this use of the Laplace lemma it is $N'$.}
+  {}
+  {passage:second-transform}
+
+% --- The residue of the projective form ---
+
+\ReaderUse{sec:geometry}{sec:question}{n}
+\ReaderUse{sec:geometry}{sec:question}{\PP}
+\ReaderUse{sec:geometry}{sec:question}{p}
+\ReaderUse{sec:geometry}{sec:question}{F_s}
+\ReaderUse{sec:geometry}{sec:question}{s}
+\ReaderUse{sec:geometry}{sec:question}{U_s}
+\ReaderUse{sec:geometry}{sec:question}{m_i}
+\ReaderSymbol{sec:geometry}{i}
+  {Mass index}{Integer from 1 to $n$}
+  {Numbers the masses and their signs.}
+  {}
+  {prop:resolution}
+\ReaderSymbol{sec:geometry}{Z}
+  {Resolved ambient variety}{Smooth projective variety of dimension $p$}
+  {Obtained from $\PP^p$ by blowups that do not depend on $s$.}
+  {}
+  {prop:resolution}
+\ReaderSymbol{sec:geometry}{X_s}
+  {Resolved hypersurface}{Smooth connected variety of dimension $p-1$}
+  {The strict transform of the zero set of $F_s$, for $s$ outside the listed values.}
+  {}
+  {prop:resolution}
+\ReaderSymbol{sec:geometry}{\ep_i}
+  {Sign}{Either $1$ or $-1$}
+  {The sign of the mass $m_i$ in a signed sum.}
+  {}
+  {prop:resolution}
+\ReaderSymbol{sec:geometry}{\eta_s}
+  {Residue}{Holomorphic form of degree $p-1$ on $X_s$}
+  {The residue of the pulled back form $\omega_s$.}
+  {}
+  {prop:resolution}
+\ReaderSymbol{sec:geometry}{H^{p-1,0}}
+  {Top holomorphic forms}{Vector space of dimension one}
+  {The space of holomorphic forms of degree $p-1$ on $X_s$.}
+  {}
+  {prop:resolution}
+
+\ReaderSymbol{proof-prop:resolution}{i}
+  {Index}{Positive integer}
+  {Numbers the chart coordinates from 1 to $p$, or the masses and homogeneous coordinates from 1 to $n$.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{x_j}
+  {Homogeneous coordinate}{Coordinate on $\PP^p$}
+  {A coordinate after relabelling. In the charts $x_1=1$.}
+  {}
+  {proof-prop:resolution}
+\ReaderAlias{proof-prop:resolution}{x_j}{x_1}
+\ReaderAlias{proof-prop:resolution}{x_j}{x_2}
+\ReaderAlias{proof-prop:resolution}{x_j}{x_i}
+\ReaderSymbol{proof-prop:resolution}{j}
+  {Coordinate index}{Integer from 1 to $n$}
+  {Numbers the coordinates and the factors in the chart.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{t_j}
+  {Chart coordinate}{Coordinate on a chart of the blowup}
+  {The products $t_1\cdots t_{j-1}$ give the coordinates $x_j$.}
+  {}
+  {proof-prop:resolution}
+\ReaderAlias{proof-prop:resolution}{t_j}{t_1}
+\ReaderAlias{proof-prop:resolution}{t_j}{t_{j-1}}
+\ReaderAlias{proof-prop:resolution}{t_j}{t_{n-1}}
+\ReaderAlias{proof-prop:resolution}{t_j}{t_i}
+\ReaderAlias{proof-prop:resolution}{t_j}{t_p}
+\ReaderSymbol{proof-prop:resolution}{m_j}
+  {Mass}{Positive real number}
+  {The mass of the edge with number $j$ after relabelling.}
+  {}
+  {proof-prop:resolution}
+\ReaderAlias{proof-prop:resolution}{m_j}{m_1}
+\ReaderSymbol{proof-prop:resolution}{A}
+  {First factor}{Polynomial in the chart coordinates}
+  {The factor of the strict equation that comes from the sum $\sum m_i^2x_i$.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{B_0}
+  {Second factor}{Polynomial in the chart coordinates}
+  {The factor of the strict equation that comes from the sum of the reciprocal coordinates.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{P_0}
+  {Product of the boundary coordinates}{Monomial}
+  {The product of all chart coordinates $t_1,\ldots,t_p$.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{y_i}
+  {Rescaled coordinate}{Nonzero complex number}
+  {The product $m_ix_i$ on the projective torus.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{K_Z}
+  {Canonical bundle}{Line bundle on $Z$}
+  {The bundle of forms of top degree on $Z$.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{H}
+  {Cohomology group}{Vector space}
+  {Cohomology of a sheaf on $Z$ in the degree shown above.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{\mathcal O_Z}
+  {Functions on the ambient variety}{Structure sheaf}
+  {The sheaf of regular functions on $Z$.}
+  {}
+  {proof-prop:resolution}
+\ReaderSymbol{proof-prop:resolution}{\mathcal O_{X_s}}
+  {Functions on the hypersurface}{Structure sheaf}
+  {The sheaf of regular functions on $X_s$.}
+  {}
+  {proof-prop:resolution}
+
+\ReaderSymbol{passage:boundary}{i}
+  {First vanishing coordinate}{Integer from 1 to $p$}
+  {The least index of a chart coordinate that vanishes on the stratum.}
+  {}
+  {passage:boundary}
+\ReaderSymbol{passage:boundary}{j}
+  {Last vanishing coordinate}{Integer from 1 to $p$}
+  {The greatest index of a chart coordinate that vanishes on the stratum.}
+  {}
+  {passage:boundary}
+\ReaderSymbol{passage:boundary}{t_{i-1}}
+  {Coordinate before the first zero}{Chart coordinate}
+  {The factor $A$ has a nonzero derivative in it at a zero of $A$ on the stratum.}
+  {}
+  {passage:boundary}
+\ReaderSymbol{passage:boundary}{t_{j+1}}
+  {Coordinate after the last zero}{Chart coordinate}
+  {The factor $B_0$ has a nonzero derivative in it at a zero of $B_0$ on the stratum.}
+  {}
+  {passage:boundary}
+\ReaderSymbol{passage:boundary}{a}
+  {Local coordinate for A}{Local coordinate}
+  {Vanishes where the first factor $A$ vanishes.}
+  {}
+  {passage:boundary}
+\ReaderSymbol{passage:boundary}{b}
+  {Local coordinate for the second factor}{Local coordinate}
+  {Vanishes where $B_0$ vanishes, after a unit is absorbed.}
+  {}
+  {passage:boundary}
+\ReaderSymbol{passage:boundary}{z_i}
+  {Boundary coordinate}{Local coordinate}
+  {One of the boundary coordinates that vanish there. Their number is $h$.}
+  {}
+  {passage:boundary}
+\ReaderAlias{passage:boundary}{z_i}{z_1}
+\ReaderAlias{passage:boundary}{z_i}{z_2}
+\ReaderAlias{passage:boundary}{z_i}{z_h}
+\ReaderSymbol{passage:boundary}{v}
+  {Coordinate of the first chart}{Local coordinate}
+  {Defined by $z_1=av$.}
+  {}
+  {passage:boundary}
+\ReaderSymbol{passage:boundary}{w}
+  {Coordinate of the second chart}{Local coordinate}
+  {Defined by $a=z_1w$. It vanishes on the new strict transform.}
+  {}
+  {passage:boundary}
+
+% --- From one cycle to all periods ---
+
+\ReaderSymbol{sec:all}{h}
+  {Dimension of the fibres}{Nonnegative integer}
+  {The complex dimension of the varieties in the family.}
+  {}
+  {lem:top}
+\ReaderSymbol{sec:all}{H^{h,0}}
+  {Top holomorphic forms}{Vector space of dimension one}
+  {The space of holomorphic forms of top degree on a fibre.}
+  {}
+  {lem:top}
+
+\ReaderUse{proof-lem:top}{sec:question}{\C}
+
+\ReaderSymbol{passage:derivation}{j}
+  {Shift of the Hodge index}{Integer}
+  {The degree of a flat endomorphism that moves the first Hodge index by this number.}
+  {}
+  {passage:derivation}
+\ReaderSymbol{passage:derivation}{\delta}
+  {Derivation}{Diagonalizable derivation of a matrix block}
+  {Multiplies an endomorphism of degree $j$ by $j$.}
+  {}
+  {passage:derivation}
+\ReaderSymbol{passage:derivation}{C}
+  {Matrix of the derivation}{Matrix}
+  {The element with $\delta(X)=[C,X]$ for every matrix $X$ of the block.}
+  {}
+  {passage:derivation}
+\ReaderSymbol{passage:derivation}{E_{kl}}
+  {Matrix unit}{Matrix}
+  {Has a single entry 1, in the row and the column named by its two indices, and zeros elsewhere.}
+  {}
+  {passage:derivation}
+\ReaderAlias{passage:derivation}{E_{kl}}{E_{i1}}
+\ReaderAlias{passage:derivation}{E_{kl}}{E_{1i}}
+\ReaderSymbol{passage:derivation}{i}
+  {Summation index}{Positive integer}
+  {Runs over the rows of the matrix block.}
+  {}
+  {passage:derivation}
+
+\ReaderUse{proof-th:main}{sec:question}{p}
+\ReaderUse{proof-th:main}{sec:question}{U_s}
+\ReaderUse{proof-th:main}{sec:question}{n}
+\ReaderUse{proof-th:main}{sec:question}{F_s}
+\ReaderUse{proof-th:main}{sec:question}{\omega_s}
+\ReaderUse{proof-th:main}{sec:question}{G}
+\ReaderUse{proof-th:main}{sec:question}{s}
+\ReaderUse{proof-th:main}{sec:question}{\partial_s}
+\ReaderUse{proof-th:main}{sec:question}{d}
+\ReaderUse{proof-th:main}{sec:question}{\C}
+\ReaderUse{proof-th:main}{sec:geometry}{Z}
+\ReaderUse{proof-th:main}{sec:geometry}{X_s}
+\ReaderUse{proof-th:main}{sec:geometry}{\eta_s}
+\ReaderSymbol{proof-th:main}{H}
+  {Cohomology group}{Vector space}
+  {The complex cohomology of the space in the bracket, in the degree shown above.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{\mathcal O}
+  {Line bundle}{Line bundle on $\PP^p$}
+  {$\mathcal O(n)$ is the bundle whose sections are the forms of degree $n$.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{\rho}
+  {Restriction map}{Flat map from $\im\Res$ to $H^p(U_s)$}
+  {Induced by restricting classes from $Z\setminus X_s$ to $U_s$.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{\T}
+  {Subsystem with the residue}{Simple local subsystem of the middle cohomology}
+  {The subsystem from the preceding lemma that contains the top Hodge line. In the target of the residue map it carries a Tate twist.}
+  {}
+  {lem:top}
+\ReaderSymbol{proof-th:main}{f}
+  {Projection of the family}{Map from $U$ to $S_0$}
+  {Sends a point of the open family to its parameter.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{U}
+  {Open family}{Variety over $S_0$}
+  {The family with the fibres $U_s$.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{S_0}
+  {Parameter curve}{Smooth algebraic curve}
+  {The momentum line with finitely many points removed.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{\mathcal H^p_{\rm dR}}
+  {Relative de Rham cohomology}{Vector bundle with connection on $S_0$}
+  {The cohomology in degree $p$ of the relative differential forms.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{\nabla}
+  {Gauss–Manin connection}{Connection}
+  {Differentiates cohomology classes in the parameter.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{R^p f^{\rm an}_*}
+  {Local system of cohomology}{Direct image in degree $p$}
+  {With $\C$ after it, the local system formed by the cohomology of the fibres.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{\mathcal O_{S_0^{\rm an}}}
+  {Holomorphic functions on the curve}{Sheaf}
+  {The holomorphic functions on the parameter curve.}
+  {}
+  {proof-th:main}
+\ReaderSymbol{proof-th:main}{D_+}
+  {Standard open set}{Affine open subset of projective space}
+  {The set where the form in the bracket is not zero.}
+  {}
+  {proof-th:main}
+
+% --- The extra logarithm ---
+
+\ReaderUse{sec:extra}{sec:question}{I}
+\ReaderSymbol{sec:extra}{R}
+  {Distance along the negative axis}{Large positive number}
+  {The integral is evaluated at $s=-R$.}
+  {}
+  {lem:volume}
+
+\ReaderUse{lem:infty}{sec:question}{L}
+\ReaderUse{lem:infty}{sec:question}{s}
+\ReaderUse{lem:infty}{sec:question}{n}
+\ReaderUse{lem:infty}{sec:question}{G}
+\ReaderUse{lem:infty}{sec:question}{\C}
+\ReaderUse{lem:infty}{passage:coordinates}{N}
+\ReaderSymbol{lem:infty}{\mathcal V_L}
+  {Closed solutions}{Vector space of dimension $d$}
+  {The solutions of $Lf=0$ with their monodromy.}
+  {}
+  {lem:infty}
+\ReaderSymbol{lem:infty}{t}
+  {Coordinate at infinity}{Variable $1/s$}
+  {Equal to zero at infinite momentum.}
+  {}
+  {lem:infty}
+\ReaderSymbol{lem:infty}{U}
+  {Monodromy at infinity}{Linear operator}
+  {Analytic continuation once counterclockwise about $t=0$.}
+  {}
+  {lem:infty}
+\ReaderSymbol{lem:infty}{j}
+  {Power}{Nonnegative integer}
+  {The exponent of $U-1$.}
+  {}
+  {lem:infty}
+
+\ReaderUse{proof-lem:infty}{sec:question}{\omega_s}
+\ReaderUse{proof-lem:infty}{sec:question}{L}
+\ReaderUse{proof-lem:infty}{sec:question}{G}
+\ReaderUse{proof-lem:infty}{sec:question}{s}
+\ReaderUse{proof-lem:infty}{sec:question}{n}
+\ReaderUse{proof-lem:infty}{sec:question}{d}
+\ReaderUse{proof-lem:infty}{lem:infty}{t}
+\ReaderUse{proof-lem:infty}{lem:infty}{j}
+\ReaderUse{proof-lem:infty}{passage:coordinates}{N}
+\ReaderUse{proof-lem:infty}{passage:coordinates}{K}
+\ReaderUse{proof-lem:infty}{passage:coordinates}{v_0}
+\ReaderUse{proof-lem:infty}{passage:coordinates}{e}
+\ReaderSymbol{proof-lem:infty}{S}
+  {Image of the raising matrix}{Vector space}
+  {The space $\im N$, the same space as in the section on restoring the two factorials.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{x}
+  {Variable of the second system}{Complex variable}
+  {The integration variable of the last Laplace transform. The displayed system for $V$ calls it $t$.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{J}
+  {Restricted raising matrix}{Nilpotent matrix on $\im N$}
+  {The restriction of $N$ to its image.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{w}
+  {Constant column}{Vector in $\im J$}
+  {Labels a solution $g_w$ of the closed equation.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{g_w}
+  {Closed solution from a jump}{Function of $s$}
+  {The displayed Laplace integral. These functions form the whole solution space of $L$.}
+  {}
+  {proof-lem:infty}
+\ReaderAlias{proof-lem:infty}{g_w}{g_{v_0}}
+\ReaderSymbol{proof-lem:infty}{e^{-sx}}
+  {Laplace kernel}{Exponential function}
+  {The factor of the Laplace integral.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{e^{-v}}
+  {Exponential weight}{Exponential function}
+  {The Laplace factor after the substitution $x=tv$.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{P_1}
+  {Holomorphic factor of the second system}{Matrix of entire functions of $x$}
+  {The regular factor of the local fundamental matrix, continued to the whole plane.}
+  {}
+  {sec:twice}
+\ReaderSymbol{proof-lem:infty}{V}
+  {Regraded column}{Column of functions of $x$}
+  {The solution of the regraded second system.}
+  {}
+  {eq:phi}
+\ReaderSymbol{proof-lem:infty}{\pi}
+  {Circle constant}{Real number}
+  {The ratio of the circumference of a circle to its diameter.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{a_k}
+  {Taylor coefficient}{Constant row}
+  {The coefficient of $x^k$ in $eP_1(x)$.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{k}
+  {Power of x}{Nonnegative integer}
+  {The index of the Taylor series.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{v}
+  {Rescaled integration variable}{Positive number}
+  {Defined by $x=tv$.}
+  {}
+  {proof-lem:infty}
+\ReaderSymbol{proof-lem:infty}{C}
+  {Constant of the estimate}{Positive number}
+  {Bounds the Taylor coefficients by $C^{k+1}/k!$.}
+  {}
+  {proof-lem:infty}
+
+\ReaderUse{lem:volume}{sec:question}{n}
+\ReaderUse{lem:volume}{sec:question}{p}
+\ReaderSymbol{lem:volume}{O}
+  {Order of magnitude}{Bound}
+  {A term bounded by a constant times the expression in the bracket for large $R$.}
+  {}
+  {lem:volume}
+
+\ReaderUse{proof-lem:volume}{sec:question}{y_i}
+\ReaderUse{proof-lem:volume}{sec:question}{S}
+\ReaderUse{proof-lem:volume}{sec:question}{y}
+\ReaderUse{proof-lem:volume}{sec:question}{a}
+\ReaderUse{proof-lem:volume}{sec:question}{m_i}
+\ReaderUse{proof-lem:volume}{sec:question}{n}
+\ReaderUse{proof-lem:volume}{sec:question}{p}
+\ReaderUse{proof-lem:volume}{sec:question}{e}
+\ReaderUse{proof-lem:volume}{sec:question}{\R}
+\ReaderUse{proof-lem:volume}{lem:volume}{O}
+\ReaderSymbol{proof-lem:volume}{\rho}
+  {Spread}{Nonnegative number}
+  {The greatest minus the least of the numbers $y_1,\ldots,y_n$, where $y_n=0$.}
+  {}
+  {proof-lem:volume}
+\ReaderSymbol{proof-lem:volume}{u}
+  {Bound for the spread}{Nonnegative number}
+  {Variable in the volume of the set $\rho\le u$.}
+  {}
+  {proof-lem:volume}
+\ReaderSymbol{proof-lem:volume}{C}
+  {Constant of the comparison}{Fixed positive number}
+  {Takes the values that bound $S$ from below and from above.}
+  {}
+  {proof-lem:volume}
+
+% --- The polynomial on the right ---
+
+\ReaderUse{sec:source}{sec:question}{n}
+\ReaderUse{sec:source}{sec:question}{P}
+\ReaderUse{sec:source}{sec:question}{I}
+
+\ReaderUse{proof-prop:forcing}{sec:question}{a}
+\ReaderUse{proof-prop:forcing}{sec:question}{m_i}
+\ReaderUse{proof-prop:forcing}{sec:question}{y_i}
+\ReaderUse{proof-prop:forcing}{sec:question}{e}
+\ReaderUse{proof-prop:forcing}{sec:question}{s}
+\ReaderSymbol{proof-prop:forcing}{y}
+  {Point of integration}{Vector in $\R^p$}
+  {The vector of the logarithmic coordinates. In the threshold argument it is continued to complex values near zero.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{S}
+  {Positive form of the denominator}{Function on $\R^p$}
+  {The product of two sums in the definition of $I$. The threshold argument extends it analytically to complex arguments.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{h}
+  {Density of the volume}{Real analytic function on $u>a$}
+  {The density of the image of $\dd y$ under $S$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{u}
+  {Value of S}{Real number above $a$}
+  {The variable on the image of $S$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{\omega_u}
+  {Integrand at the value u}{Differential form}
+  {The form $\omega_s$ with $s=u$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{\pi}
+  {Circle constant}{Real number}
+  {The ratio of the circumference of a circle to its diameter.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{t}
+  {Reciprocal value}{Number in $[0,1/a]$}
+  {The variable $1/S$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{\mu}
+  {Image measure}{Finite measure on $[0,1/a]$}
+  {The image of $\dd y/S$ under $1/S$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{z}
+  {Reciprocal momentum}{Complex variable}
+  {The variable $1/s$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{Q}
+  {Operator in the reciprocal variable}{Differential operator with polynomial coefficients}
+  {Obtained from $P$ by sending a solution $f$ to $f(1/z)/z$ and clearing denominators.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{f}
+  {Solution}{Function of $s$}
+  {A solution of the equation of $P$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{T}
+  {Test distribution}{Distribution with compact support}
+  {A general distribution to which the transform $\mathcal C$ is applied.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{\mathcal C}
+  {Cauchy transform}{Linear map}
+  {Sends a compact distribution in $t$ to the function $\langle T,(z-t)^{-1}\rangle$ of $z$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{\partial_t}
+  {Derivative in t}{Derivation}
+  {Differentiation of distributions in the variable $t$.}
+  {}
+  {proof-prop:forcing}
+\ReaderSymbol{proof-prop:forcing}{\partial_z}
+  {Derivative in z}{Derivation}
+  {Differentiation in the variable $z$.}
+  {}
+  {proof-prop:forcing}
+
+\ReaderSymbol{passage:threshold}{\Im}
+  {Imaginary part}{Function of a complex number}
+  {The imaginary part of the number after it.}
+  {}
+  {passage:threshold}
+\ReaderUse{passage:threshold}{sec:question}{p}
+\ReaderUse{passage:threshold}{sec:question}{G}
+\ReaderUse{passage:threshold}{sec:question}{H}
+\ReaderSymbol{passage:threshold}{z}
+  {Distance from the threshold}{Small complex number}
+  {The momentum variable is $s=a+z$.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{\theta}
+  {Angles}{Vector of real numbers with $\theta_n=0$}
+  {On the angular slice $y=\ii\theta$.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{\theta_n}
+  {Last angle}{Real number zero}
+  {Set to zero by the common rotation.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{y^t}
+  {Transposed vector}{Row}
+  {The vector $y$ written as a row.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{B_0}
+  {Matrix of the quadratic form}{Symmetric matrix, analytic in $y$}
+  {The matrix from the integral Taylor remainder of $S-a$. It is positive definite at zero.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{X}
+  {Matrix variable}{Matrix}
+  {The argument of the linear map that gives the derivative of the square.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{A}
+  {Positive definite matrix}{Matrix}
+  {The matrix at which the derivative of the square is taken.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{x}
+  {Local coordinate}{Vector, odd function of $y$}
+  {The vector $B_0(y)^{1/2}y$, in which $S-a$ is a sum of squares.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{x_j}
+  {Component of the local coordinate}{Number}
+  {The component of $x$ with number $j$.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{v}
+  {Real coordinate on the angular slice}{Real vector, then its length}
+  {On the angular slice $x=\ii v$. In the radial integral it is the radius.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{J_0}
+  {Inverse Jacobian determinant}{Analytic function near zero}
+  {The Jacobian determinant of $y$ as a function of $x$.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{F_0}
+  {Spherical integral}{Even holomorphic function near zero}
+  {The integral of $J_0(r\omega)$ over the unit sphere.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{r}
+  {Radius}{Small number}
+  {The length of $x$, later rotated in the complex plane.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{\omega}
+  {Point of the unit sphere}{Unit vector}
+  {The direction of $x$.}
+  {}
+  {passage:threshold}
+\ReaderSymbol{passage:threshold}{\delta}
+  {Cutoff}{Small positive number}
+  {The radial integrals run from zero to this radius.}
+  {}
+  {passage:threshold}
+
+% --- Why nonlinear equations need the same order ---
+
+\ReaderUse{sec:affine}{sec:question}{L}
+\ReaderUse{sec:affine}{sec:question}{I}
+\ReaderUse{sec:affine}{sec:question}{\C}
+\ReaderUse{sec:affine}{sec:question}{s}
+\ReaderUse{sec:affine}{sec:question}{G}
+\ReaderUse{sec:affine}{sec:question}{a}
+\ReaderUse{sec:affine}{sec:question}{\partial_s}
+\ReaderSymbol{sec:affine}{m_1}
+  {Mass for two edges}{Positive real number}
+  {One of the two masses in the example with two edges.}
+  {}
+  {sec:affine}
+\ReaderAlias{sec:affine}{m_1}{m_2}
+\ReaderSymbol{sec:affine}{r}
+  {Source of the monic equation}{Nonzero rational function of $s$}
+  {The function $LI$.}
+  {}
+  {sec:affine}
+\ReaderSymbol{sec:affine}{P}
+  {Operator without denominators}{Operator with coefficients in $\C[s]$}
+  {The product of $L$ and a polynomial that clears its denominators. The example shows it for two edges.}
+  {}
+  {prop:forcing}
+\ReaderSymbol{sec:affine}{a_-}
+  {Lower branch point for two edges}{Real number $(m_1-m_2)^2$}
+  {The square of the difference of the two masses.}
+  {}
+  {sec:affine}
+\ReaderSymbol{sec:affine}{q}
+  {Degree excess}{Integer at least 1}
+  {The greatest value of $\deg p_j-j$.}
+  {}
+  {cor:source}
+\ReaderSymbol{sec:affine}{A}
+  {Leading Euler polynomial}{Polynomial in one variable}
+  {The highest power of $s$ in $P$ is $s^qA(s\partial_s)$.}
+  {}
+  {cor:source}
+\ReaderSymbol{sec:affine}{A(X)=X+1}
+  {Euler polynomial for two edges}{Polynomial in a formal variable}
+  {The polynomial $A$ of the example, written in a variable $X$ that stands for $s\partial_s$.}
+  {}
+  {sec:affine}
+
+\ReaderUse{proof-th:uncut}{sec:question}{d}
+\ReaderUse{proof-th:uncut}{sec:question}{n}
+\ReaderUse{proof-th:uncut}{sec:question}{p}
+\ReaderUse{proof-th:uncut}{sec:question}{K_L}
+\ReaderUse{proof-th:uncut}{lem:infty}{\mathcal V_L}
+\ReaderUse{proof-th:uncut}{lem:infty}{t}
+\ReaderUse{proof-th:uncut}{lem:infty}{U}
+\ReaderSymbol{proof-th:uncut}{O}
+  {Order of magnitude}{Bound}
+  {A term bounded by a constant times the expression in the bracket near $t=0$.}
+  {}
+  {proof-th:uncut}
+\ReaderSymbol{proof-th:uncut}{\pi}
+  {Circle constant}{Real number}
+  {The ratio of the circumference of a circle to its diameter.}
+  {}
+  {proof-th:uncut}
+\ReaderSymbol{proof-th:uncut}{\mathcal G}
+  {Closed monodromy group}{Complex algebraic group}
+  {The Zariski closure of the monodromy on the closed solutions.}
+  {}
+  {proof-th:uncut}
+\ReaderSymbol{proof-th:uncut}{\mathcal H}
+  {Monodromy group with the integral}{Complex algebraic group}
+  {The Zariski closure of the monodromy on the span of the closed solutions and $I$.}
+  {}
+  {proof-th:uncut}
+\ReaderSymbol{proof-th:uncut}{v}
+  {Closed solution}{Element of $\mathcal V_L$}
+  {The correction in a supposed invariant lift $I+v$.}
+  {}
+  {proof-th:uncut}
+
+\ReaderUse{cor:source}{sec:question}{n}
+\ReaderUse{cor:source}{sec:question}{p}
+\ReaderSymbol{cor:source}{p_j}
+  {Coefficient of the operator}{Polynomial in $s$}
+  {The coefficient of $\partial_s^j$ in $P$.}
+  {}
+  {cor:source}
+\ReaderSymbol{cor:source}{j}
+  {Order of a derivative}{Nonnegative integer}
+  {Numbers the terms of $P$ by the order of the derivative.}
+  {}
+  {cor:source}
+\ReaderAlias{cor:source}{j}{\max_j}
+
+\ReaderUse{proof-cor:source}{sec:question}{n}
+\ReaderUse{proof-cor:source}{sec:question}{p}
+\ReaderSymbol{proof-cor:source}{X}
+  {Logarithmic variable}{Function $\log(-s)$}
+  {The logarithm in which the terms at order $1/s$ are polynomials.}
+  {}
+  {proof-cor:source}
+\ReaderSymbol{proof-cor:source}{D_0}
+  {Logarithmic polynomial}{Polynomial in $X$ of degree $p$}
+  {The coefficient of $1/s$ in $I$ at infinity. Its leading term is $-nX^p$.}
+  {}
+  {proof-cor:source}
+\ReaderSymbol{proof-cor:source}{\partial_X}
+  {Derivative in X}{Derivation}
+  {Differentiation in the variable $X$.}
+  {}
+  {proof-cor:source}
+
+% --- Several mass lists in one variable ---
+
+\ReaderUse{sec:joint}{sec:question}{I}
+\ReaderSymbol{sec:joint}{n_i}
+  {Number of edges in a list}{Integer at least 2}
+  {The number of masses in the list with number $i$.}
+  {}
+  {th:joint}
+\ReaderSymbol{sec:joint}{d_i}
+  {Closed order of a list}{Positive integer}
+  {The least closed order for the list with number $i$.}
+  {}
+  {th:joint}
+\ReaderSymbol{sec:joint}{I_i}
+  {Uncut integral of a list}{Function of $s$}
+  {The uncut integral for the mass list with number $i$. A bracketed superscript counts derivatives.}
+  {}
+  {th:joint}
+\ReaderSymbol{sec:joint}{j}
+  {Order of a derivative}{Integer from 0 to $d_i-1$}
+  {The number of derivatives taken.}
+  {}
+  {th:joint}
+
+\ReaderUse{proof-th:joint}{sec:question}{G}
+\ReaderUse{proof-th:joint}{sec:question}{H}
+\ReaderUse{proof-th:joint}{sec:question}{s}
+\ReaderUse{proof-th:joint}{sec:question}{p}
+\ReaderUse{proof-th:joint}{sec:question}{e}
+\ReaderUse{proof-th:joint}{sec:question}{\E}
+\ReaderSymbol{proof-th:joint}{\ep_j}
+  {Sign}{Either $1$ or $-1$}
+  {The sign of the mass $m_j$ in a signed sum.}
+  {}
+  {eq:recover}
+\ReaderSymbol{proof-th:joint}{m_j}
+  {Mass}{Positive real number}
+  {The mass with number $j$ in one list.}
+  {}
+  {eq:recover}
+\ReaderSymbol{proof-th:joint}{j}
+  {Mass index}{Integer from 1 to $n$}
+  {Numbers the masses of one list.}
+  {}
+  {eq:recover}
+\ReaderSymbol{proof-th:joint}{b_j}
+  {Signed mass}{Nonzero real number}
+  {The product $\ep_jm_j$.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{B_1}
+  {Signed sum}{Nonzero real number}
+  {The sum of the signed masses at the critical point.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{x_j}
+  {Angle increment}{Real number}
+  {The change of the angle with number $j$ from the critical point, with $x_n=0$.}
+  {}
+  {proof-th:joint}
+\ReaderAlias{proof-th:joint}{x_j}{x_n}
+\ReaderSymbol{proof-th:joint}{\pi}
+  {Circle constant}{Real number}
+  {The ratio of the circumference of a circle to its diameter.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{\chi}
+  {Cutoff function}{Smooth function with compact support}
+  {Supported near the critical value and equal to one close to it.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{\lambda}
+  {Fourier variable}{Large real number}
+  {The frequency in the oscillating integral over the angles.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{\xi}
+  {Dual variable of one coordinate}{Real number}
+  {The Fourier variable of one Morse coordinate.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{M}
+  {Largest signed sum}{Positive real number}
+  {The sum of all masses in the list.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{u}
+  {Signed sum}{Real number}
+  {One of the two square roots of a displayed value.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{b_0}
+  {Smallest mass}{Positive real number}
+  {The smallest positive subset sum.}
+  {}
+  {proof-th:joint}
+\ReaderSymbol{proof-th:joint}{y}
+  {Smallest remaining sum}{Nonnegative real number}
+  {The least subset sum that has not yet been deleted.}
+  {}
+  {proof-th:joint}
+
+% --- A consequence for moments ---
+
+\ReaderUse{sec:moments}{sec:question}{\C}
+\ReaderUse{sec:moments}{sec:question}{D}
+\ReaderUse{sec:moments}{sec:question}{b}
+\ReaderUse{sec:moments}{sec:question}{c}
+\ReaderUse{sec:moments}{sec:question}{d}
+\ReaderUse{sec:moments}{sec:question}{n}
+\ReaderUse{sec:moments}{sec:question}{G}
+\ReaderUse{sec:moments}{sec:question}{s}
+\ReaderUse{sec:moments}{sec:question}{\partial_s}
+\ReaderSymbol{sec:moments}{M_{k+j}}
+  {Even moment}{Positive real number}
+  {The expectation of $H^{k+j}$, the squared distance raised to the power $k+j$.}
+  {}
+  {sec:moments}
+\ReaderSymbol{sec:moments}{n_1}
+  {Multiplicity}{Positive integer}
+  {The number of edges with one of three different masses.}
+  {}
+  {sec:moments}
+\ReaderAlias{sec:moments}{n_1}{n_2}
+\ReaderAlias{sec:moments}{n_1}{n_3}
+\ReaderSymbol{sec:moments}{P_j}
+  {Coefficient of the recurrence}{Polynomial in $k$}
+  {Multiplies the moment $M_{k+j}$. The first and the last are not zero.}
+  {}
+  {sec:moments}
+\ReaderAlias{sec:moments}{P_j}{P_0}
+\ReaderAlias{sec:moments}{P_j}{P_w}
+\ReaderSymbol{sec:moments}{k}
+  {Moment index}{Large integer}
+  {The recurrence is required for all sufficiently large $k$.}
+  {}
+  {sec:moments}
+\ReaderSymbol{sec:moments}{j}
+  {Shift}{Integer from 0 to $w$}
+  {Numbers the terms of the recurrence.}
+  {}
+  {sec:moments}
+\ReaderAlias{sec:moments}{j}{\max_j}
+\ReaderSymbol{sec:moments}{w}
+  {Width of the recurrence}{Nonnegative integer}
+  {The greatest shift in the recurrence. It may vary.}
+  {}
+  {sec:moments}
+\ReaderSymbol{sec:moments}{\Theta}
+  {Euler derivation in s}{Operator $s\partial_s$}
+  {Multiplies $s^k$ by $k$.}
+  {}
+  {proof-cor:moment-degree}
+
+% --- Titles of cited works ---
+
+\ReaderSymbol{references}{L}
+  {L-function}{Analytic function}
+  {Part of the name L-series in the title of a cited work.}
+  {}
+  {references}
+\ReaderSymbol{references}{A_4}
+  {Root lattice}{Lattice of rank 4}
+  {The root lattice of type A with rank 4, in the title of a cited work.}
+  {}
+  {references}

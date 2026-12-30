@@ -1,0 +1,70 @@
+{
+ "context": "The sunset graph has two vertices joined by \\(n\\) parallel edges, each with a positive mass. In dimension two, with unit propagator powers, its Feynman integral depends on the square \\(s\\) of the external momentum. Integrating the same expression over closed cycles gives periods that satisfy a linear differential equation in \\(s\\), the [Picard–Fuchs equation](term:picard-fuchs). [Lairez and Vanhove](source:lv) conjectured its least order for generic masses. This paper proves the conjecture and finds the order for every list of positive masses. The [Feynman integral itself](term:uncut) has a domain with a boundary, and a homogeneous linear equation for it needs exactly one order more.",
+ "figure": {
+  "title": "Which coincidences count?",
+  "text": "The even moments of a planar random walk with steps \\(m_1,\\ldots,m_n\\) lead to a linear system, drawn here as chains of dots. Two Laplace transforms shorten the chains, and the dots that remain count the order. Apply them, then move the masses. With four masses, making two of them equal lowers the order. A coincidence such as \\(1+2=3\\) does not."
+ },
+ "results": [
+  [
+   "th:main",
+   "The order for every list of positive masses. It depends only on how many times each mass value occurs."
+  ],
+  [
+   "th:uncut",
+   "The order for the Feynman integral, and a lower bound that covers nonlinear equations too."
+  ]
+ ],
+ "matters": [
+  "Masses 1, 2, 3, 4 and 1, 2, 3, 5 have different coincidences among their signed sums, and both give order six. Repeating a mass, as in 1, 1, 3, 5, gives five. Equal signed sums do no harm because [the underlying system stays simple](result:lem:cyclic).",
+  "The extra order comes from one logarithm. At infinite momentum closed periods have logarithms of degree at most \\(n-2\\), and [the Feynman integral reaches degree \\(n-1\\)](result:lem:volume)."
+ ],
+ "elsewhere": [
+  "The same number answers a question about [Pearson's random walk](source:pearson) in the plane, with steps of any fixed positive lengths. [Verrill](source:verrill) found polynomial recurrences for its even moments and left the degree of their coefficients open. The [least possible degree](result:cor:moment-degree) is the order found here."
+ ],
+ "terms": {
+  "picard-fuchs": {
+   "title": "Picard–Fuchs equation",
+   "text": "A linear differential equation, with rational functions of the parameter as coefficients, for the periods of a family. Here the parameter is \\(s\\), and a closed period is the integral of \\(\\omega_s\\) over a closed cycle that avoids the zeros of \\(F_s\\). The paper asks that the operator turn \\(\\omega_s\\) itself into the derivative of a form that is regular where \\(F_s\\) is not zero. Such an operator gives zero for every closed period.",
+   "pictures": [],
+   "more": {
+    "text": "Picard–Fuchs equation on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Picard%E2%80%93Fuchs_equation"
+   }
+  },
+  "uncut": {
+   "title": "Uncut integral",
+   "text": "The integral \\(I\\) over the whole simplex of positive projective coordinates, for \\(s\\) off the real ray from \\((\\sum_i m_i)^2\\) to infinity. The simplex has a boundary, so the operator \\(L\\) that sends closed periods to zero need not send \\(I\\) to zero. The paper proves that, once the denominators of \\(L\\) are cleared, the right side is a nonzero polynomial in \\(s\\). Its coefficients may depend on the masses.",
+   "pictures": [],
+   "more": {
+    "text": "Feynman parametrization on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Feynman_parametrization"
+   }
+  }
+ },
+ "related": [
+  {
+   "paper": "sunset-monodromy",
+   "relation": "Follows the same periods as \\(s\\) runs around loops. The order proved here is the size of the matrices that appear."
+  }
+ ],
+ "sources": {
+  "lv": {
+   "url": "https://arxiv.org/abs/2209.10962",
+   "title": "Algorithms for minimal Picard–Fuchs operators of Feynman integrals",
+   "citation": "P. Lairez and P. Vanhove, arXiv:2209.10962",
+   "text": "Conjecture 4.0.1 gives the order for generic masses. The authors computed examples through six edges, with a modular experiment for seven."
+  },
+  "pearson": {
+   "url": "https://doi.org/10.1038/072294b0",
+   "title": "The problem of the random walk",
+   "citation": "K. Pearson, Nature 72 (1905), 294",
+   "text": "The classical random walk in the plane."
+  },
+  "verrill": {
+   "url": "https://arxiv.org/abs/math/0407327",
+   "title": "Sums of squares of binomial coefficients, with applications to Picard–Fuchs equations",
+   "citation": "H. A. Verrill, arXiv:math/0407327",
+   "text": "Shows that the moments satisfy a polynomial recurrence with at most \\(2^{n-1}+1\\) terms. Remark 7 leaves the degree of the coefficients open."
+  }
+ }
+}
